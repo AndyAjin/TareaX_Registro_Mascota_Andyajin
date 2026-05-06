@@ -1,0 +1,5 @@
+Lulu,Canino,Pitbull Nariz Rosa,3,24.3
+Michi,Felino,Angora,2,12.21
+Dory,pez,Pez cirujano,1,1.2
+Pericle,ave,Loro,4,18.1
+Fill,reptil,Camaleon,2,8.5
